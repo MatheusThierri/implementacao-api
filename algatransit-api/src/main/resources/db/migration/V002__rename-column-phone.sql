@@ -1,0 +1,1 @@
+ALTER TABLE owner RENAME COLUMN phone TO telephone;
